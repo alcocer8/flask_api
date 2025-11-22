@@ -1,18 +1,11 @@
 from flask import Flask
-from flask_restful import Api, Resource
-from sqlalchemy import create_engine
-from sqlalchemy.orm import Session, DeclarativeBase
-
-from app.database import Base
 from app.routes import user_bp
-from app.models import User
-
+from app.database import Base, engine 
 
 def init_app():
     app = Flask(__name__)
 
-    # Creando los modelos de BD
-    engine = create_engine("sqlite:///database.db", echo=True)
+    # Creado las tablas si es necesario
     Base.metadata.create_all(engine)
 
     # Registrando las rutas
