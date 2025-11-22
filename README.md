@@ -17,6 +17,6 @@ Este proyecto lo hare en FLASK, no debere de tardarme mas de 1 hora en configura
 # TODO
 - Reorganizar el proyecto para que tenga un mejor esctructura. Listo
 - Generar la aplicacion inicila del proyecto. Listo
-- Obtener informacion desde una ruta.
-- Generar todo un CRUD, con el modelo Task
+- Obtener informacion desde una ruta. Listo
+- Generar todo un CRUD, con el modelo Task. 
 - Crear una conexion con una BD, con ayuda de eloquent

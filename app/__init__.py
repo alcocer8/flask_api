@@ -1,6 +1,6 @@
 from flask import Flask
 from flask_restful import Api, Resource
-from .routes import user_bp
+from app.routes import user_bp
 
 
 def init_app():
