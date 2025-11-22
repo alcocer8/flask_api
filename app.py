@@ -1,16 +1,5 @@
-from flask import Flask
-from flask_restful import Api, Resource
-
-app = Flask(__name__)
-api = Api(app)
-
-
-class HelloWorld(Resource):
-    def get(self):
-        return {"message": "Hello World!"}
-
-
-api.add_resource(HelloWorld, "/")
+from app import init_app
 
 if __name__ == "__main__":
+    app = init_app()
     app.run(debug=True)
