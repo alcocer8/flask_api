@@ -5,7 +5,6 @@ from app.resources.user_resource import UserResource
 # Cramos el blueprint
 user_bp = Blueprint("users", __name__)
 
+
 api = Api(user_bp)
-
-
-api.add_resource(UserResource, "/users")
+api.add_resource(UserResource, "/users/<int:user_id>")

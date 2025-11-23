@@ -19,4 +19,33 @@ Este proyecto lo hare en FLASK, no debere de tardarme mas de 1 hora en configura
 - Generar la aplicacion inicila del proyecto. Listo
 - Obtener informacion desde una ruta. Listo
 - Crear una conexion con una BD, con ayuda de SQLAlchemy. Listo
+- Crear las validaciones para que el recibamos un json ya definido para cada metodo. Listo.
 - Generar todo un CRUD, con el modelo Task. 
+
+# Notas
+- Consistencia y convenciones para respuestas HTTP
+    - Consistencia: que todas las respuestas tengan el mismo formato.
+    - Claridad: saber si la operación fue exitosa o falló.
+    - Debuggabilidad: en caso de error, saber qué ocurrió.
+    - Extensibilidad: permitir agregar metadatos más adelante sin romper a los clientes.
+
+## Ejemplo
+``` JSON
+// Success
+{
+  "status": "success",
+  "message": "Usuario creado correctamente",
+  "data": { ... }
+}
+
+// Falied
+{
+  "status": "error",
+  "message": "El usuario no existe",
+  "errors": [ ... ]   // opcional
+}
+
+```
+
+# Cosas interesantes para aprender.
+- Decoradores
