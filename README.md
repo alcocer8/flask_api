@@ -15,14 +15,20 @@ Este proyecto lo hare en FLASK, no debere de tardarme mas de 1 hora en configura
 
 
 # TODO
-- Reorganizar el proyecto para que tenga un mejor esctructura. Listo
-- Generar la aplicacion inicila del proyecto. Listo
-- Obtener informacion desde una ruta. Listo
-- Crear una conexion con una BD, con ayuda de SQLAlchemy. Listo
-- Crear las validaciones para que el recibamos un json ya definido para cada metodo. Listo.
-- Generar todo un CRUD, con el modelo Task. 
+- [x] Reorganizar el proyecto para que tenga un mejor esctructura. 
+- [x] Generar la aplicacion inicila del proyecto. 
+- [x] Obtener informacion desde una ruta. 
+- [x] Crear una conexion con una BD, con ayuda de SQLAlchemy. 
+- [x] Crear las validaciones para que el recibamos un json ya definido para cada metodo.
+- Generar todo un CRUD, con el modelo User.
+  - [] Create
+  - [] Read
+  - [] Update
+  - [] Delete
+
 
 # Notas
+- Si vamos a crear un objecto global, debemos considerar que no debe verse modificado en cado peticion.
 - Consistencia y convenciones para respuestas HTTP
     - Consistencia: que todas las respuestas tengan el mismo formato.
     - Claridad: saber si la operación fue exitosa o falló.

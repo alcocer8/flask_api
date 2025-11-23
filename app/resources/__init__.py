@@ -1,3 +1,3 @@
-from .user_resource import UserResource
+from .user_resource import UserResource, UsersResource
 
-__all__ = [UserResource]
+__all__ = [UserResource, UsersResource]
