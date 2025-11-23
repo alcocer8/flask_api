@@ -1,3 +1,3 @@
-from .user_schema import UserInputSchema, UserSchema
+from .user_schema import UserRequestSchema, UserResponseSchema
 
-__all__ = [UserInputSchema, UserSchema]
+__all__ = [UserRequestSchema, UserResponseSchema]
